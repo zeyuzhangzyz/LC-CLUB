@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use LC-CLUB in your research, please cite the ICLR 2027 paper."
+title: "LC-CLUB"
+type: software
+license: MIT
+repository-code: "https://github.com/zeyuzhangzyz/LC-CLUB"
+authors:
+  - family-names: Zhang
+    given-names: Zeyu
+  - family-names: Liu
+    given-names: Maoli
+  - family-names: Dai
+    given-names: Xiangxiang
+  - family-names: Li
+    given-names: Zhuohua
+  - family-names: Wang
+    given-names: Xuchuang
+  - family-names: Liu
+    given-names: Xutong
+  - family-names: Hajiesmaili
+    given-names: Mohammad
+  - family-names: Lui
+    given-names: John C.S.
+preferred-citation:
+  type: conference-paper
+  title: "Frequency-Agnostic Online Clustering of Bandits via Local Certification"
+  collection-title: "International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=OTn4LX7KlD"
+  authors:
+    - family-names: Zhang
+      given-names: Zeyu
+    - family-names: Liu
+      given-names: Maoli
+    - family-names: Dai
+      given-names: Xiangxiang
+    - family-names: Li
+      given-names: Zhuohua
+    - family-names: Wang
+      given-names: Xuchuang
+    - family-names: Liu
+      given-names: Xutong
+    - family-names: Hajiesmaili
+      given-names: Mohammad
+    - family-names: Lui
+      given-names: John C.S.

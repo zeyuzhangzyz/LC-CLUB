@@ -1,0 +1,2108 @@
+{
+ "status": "complete",
+ "trajectories": 525,
+ "cases": 75,
+ "uncertainty": "mean +/- one seed standard error; ddof=1",
+ "summaries": [
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 325808.8530098715,
+   "regret_se": 470.409789910867,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 3590.117425063288,
+   "regret_se": 28.30888842379952,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 448206.34093268646,
+   "regret_se": 2078.1013866306344,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 315592.3656947147,
+   "regret_se": 583.0944990217912,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 30175928.659237802,
+   "regret_se": 328.5069378552953,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2051000.9982115063,
+   "regret_se": 213.96953813222973,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting00",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 298968.3393260011,
+   "regret_se": 403.00883901504614,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 325098.2654897383,
+   "regret_se": 347.7576574039911,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 3599.323461514924,
+   "regret_se": 66.56414603512592,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 325222.3836130464,
+   "regret_se": 312.9094332712347,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 312088.1271988073,
+   "regret_se": 394.53574019369324,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 30176541.087651365,
+   "regret_se": 639.2275652975401,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2051010.909009566,
+   "regret_se": 252.3953297481372,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting01",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 298289.86674211675,
+   "regret_se": 399.41590001535246,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 323580.9780176032,
+   "regret_se": 631.5105415656296,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 3620.209059732225,
+   "regret_se": 52.24483992797995,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 322627.53795591416,
+   "regret_se": 497.9095663131416,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 312179.1170457269,
+   "regret_se": 336.2367624767462,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 30177045.77625354,
+   "regret_se": 1351.723470463829,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2051476.1257439968,
+   "regret_se": 154.94939635667083,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting02",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 301038.6647020884,
+   "regret_se": 566.7228322319772,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 310774.9805293368,
+   "regret_se": 386.5396280153984,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 3608.3885431699664,
+   "regret_se": 57.783866370395565,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 322842.5459136539,
+   "regret_se": 784.7442771851231,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 302040.1546442122,
+   "regret_se": 526.9244311561437,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 30176640.212380596,
+   "regret_se": 1020.9196222775188,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2051249.6840757933,
+   "regret_se": 100.9061309819526,
+   "admitted_mean": 995.8,
+   "admitted_se": 0.6633249580710798
+  },
+  {
+   "setting_id": "setting03",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 298770.8904720942,
+   "regret_se": 409.34664746489204,
+   "admitted_mean": 571.6,
+   "admitted_se": 0.39999999999999997
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 259155.00407565758,
+   "regret_se": 380.2546064494346,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 3546.5368741815864,
+   "regret_se": 28.32742752660406,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 401939.15091365424,
+   "regret_se": 6081.157803486174,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 251933.887828597,
+   "regret_se": 525.274049458979,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 30175791.285603963,
+   "regret_se": 800.9448029769458,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1451542.5881916191,
+   "regret_se": 143.7893358357324,
+   "admitted_mean": 498.2,
+   "admitted_se": 0.58309518948453
+  },
+  {
+   "setting_id": "setting04",
+   "arm_space": "augmented_unit_sphere",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 253326.61504700972,
+   "regret_se": 364.255098992889,
+   "admitted_mean": 253.2,
+   "admitted_se": 0.48989794855663554
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1815674.7035418383,
+   "regret_se": 397.9518880645958,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 76946.71946956676,
+   "regret_se": 138.74199109308375,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1846120.5305250022,
+   "regret_se": 861.2935300528532,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1798268.4908305772,
+   "regret_se": 978.5844173807409,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 33366367.202753115,
+   "regret_se": 403.9327162648229,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2270170.976549598,
+   "regret_se": 145.56221077853604,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting05",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1116404.2258732652,
+   "regret_se": 328.40311403503813,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1815918.4777206443,
+   "regret_se": 748.8487585871098,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 76551.27969427257,
+   "regret_se": 192.86790496011005,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1816065.3992299673,
+   "regret_se": 549.8936895810773,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1797416.097710744,
+   "regret_se": 1052.5291175349055,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 33365838.225700624,
+   "regret_se": 750.75529448453,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2270370.748189731,
+   "regret_se": 267.5725395011787,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting06",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1116196.5765355185,
+   "regret_se": 510.12440284284156,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1724407.999724609,
+   "regret_se": 312.44476854164054,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 75335.12527076107,
+   "regret_se": 269.8357293718018,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1724957.3093268946,
+   "regret_se": 473.24040801055986,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1704820.7549879241,
+   "regret_se": 2004.1773451544261,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 33365708.537142593,
+   "regret_se": 782.0509561270409,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2270288.819249954,
+   "regret_se": 143.00283445163998,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting07",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1123003.335986095,
+   "regret_se": 369.4830778528182,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1416577.4987424738,
+   "regret_se": 474.22296862198044,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 72060.97382965538,
+   "regret_se": 29.641326299972807,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1431689.70802418,
+   "regret_se": 899.8560239813331,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1392537.3160492103,
+   "regret_se": 451.0389382678164,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 33366020.311765898,
+   "regret_se": 365.1370463990821,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 2271917.3446476785,
+   "regret_se": 211.10350476649148,
+   "admitted_mean": 995.8,
+   "admitted_se": 0.6633249580710798
+  },
+  {
+   "setting_id": "setting08",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1052661.082083318,
+   "regret_se": 171.6020972194671,
+   "admitted_mean": 571.6,
+   "admitted_se": 0.39999999999999997
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 921361.0734719882,
+   "regret_se": 673.9194256729303,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 65949.48369903002,
+   "regret_se": 204.49772612939967,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1117303.7061549984,
+   "regret_se": 10523.548736045195,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 902422.0829464849,
+   "regret_se": 1086.727495006625,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 33366275.86557548,
+   "regret_se": 402.1350895207163,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 1615236.67626464,
+   "regret_se": 371.05513866831524,
+   "admitted_mean": 498.2,
+   "admitted_se": 0.58309518948453
+  },
+  {
+   "setting_id": "setting09",
+   "arm_space": "constructed_h2a4b4",
+   "reward_model": "bernoulli",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 722365.3159546047,
+   "regret_se": 543.4606317807934,
+   "admitted_mean": 253.2,
+   "admitted_se": 0.48989794855663554
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 376123.1577069212,
+   "regret_se": 1142.044488492244,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 5941.045237381708,
+   "regret_se": 100.77748226426849,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 386782.3528474847,
+   "regret_se": 1798.235970980693,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 375954.1139300548,
+   "regret_se": 817.8972007204941,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 60902582.70796927,
+   "regret_se": 897.0039290921961,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 9552632.624757204,
+   "regret_se": 480.11715311184435,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting10",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "sine",
+   "alpha": null,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 350775.7724594473,
+   "regret_se": 1134.9748030522344,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 375825.47444241284,
+   "regret_se": 830.8954250140264,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 5964.748182219693,
+   "regret_se": 160.42001931758898,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 371321.5213383856,
+   "regret_se": 736.2456667603893,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 376157.71877618256,
+   "regret_se": 1084.9719085980007,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 60901295.55836718,
+   "regret_se": 1403.23667778638,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 9552810.74658599,
+   "regret_se": 278.5658247188253,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting11",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.0,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 350343.130144935,
+   "regret_se": 763.8991983619804,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 367525.3261742385,
+   "regret_se": 506.385547216417,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 5831.313950350062,
+   "regret_se": 91.65357284963993,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 363465.644632423,
+   "regret_se": 820.4110939734809,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 365581.36193057365,
+   "regret_se": 786.2101247868674,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 60901187.2655046,
+   "regret_se": 1499.066026354642,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 9553192.859775256,
+   "regret_se": 141.96868857527315,
+   "admitted_mean": 1000.0,
+   "admitted_se": 0.0
+  },
+  {
+   "setting_id": "setting12",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 0.5,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 349010.3999303206,
+   "regret_se": 472.63498182388327,
+   "admitted_mean": 672.6,
+   "admitted_se": 0.6782329983125268
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 333282.18365730153,
+   "regret_se": 738.2002366739462,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 5685.21155163448,
+   "regret_se": 109.54619692069296,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 328366.09922300326,
+   "regret_se": 1503.6699578617363,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 331889.41862238164,
+   "regret_se": 514.8792762546774,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 60900361.311302245,
+   "regret_se": 1036.2716860270134,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 8883493.04485843,
+   "regret_se": 503.84054400960747,
+   "admitted_mean": 751.4,
+   "admitted_se": 0.39999999999999997
+  },
+  {
+   "setting_id": "setting13",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.0,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 320393.9629398416,
+   "regret_se": 702.0232447576112,
+   "admitted_mean": 315.4,
+   "admitted_se": 0.39999999999999997
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LinUCB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 265737.1686794238,
+   "regret_se": 500.9409061303166,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "Oracle",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 5508.710577169031,
+   "regret_se": 131.93797604700913,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "CLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 327069.6598853886,
+   "regret_se": 7536.6751255349245,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "SCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 264995.3783564599,
+   "regret_se": 625.2200532977956,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "UniCLUB",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 60900566.41670372,
+   "regret_se": 568.8331039211391,
+   "admitted_mean": null,
+   "admitted_se": null
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LC-CLUB-U_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 5068669.458119267,
+   "regret_se": 790.5727069580626,
+   "admitted_mean": 330.4,
+   "admitted_se": 0.24494897427831783
+  },
+  {
+   "setting_id": "setting14",
+   "arm_space": "unit_sphere",
+   "reward_model": "gaussian",
+   "users": 1000,
+   "arrival": "zipf",
+   "alpha": 1.5,
+   "policy": "LC-CLUB-L_C0.5",
+   "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "regret_mean": 258477.06394948415,
+   "regret_se": 427.76143767141093,
+   "admitted_mean": 144.0,
+   "admitted_se": 0.0
+  }
+ ]
+}

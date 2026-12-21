@@ -1,0 +1,1084 @@
+{
+  "tasks": [
+    {
+      "task_id": "exact1000-zipf_0-seed10-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed10-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed10-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed10-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed10-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed10-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed10-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed11-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed11-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed11-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed11-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed11-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed11-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed11-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed12-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed12-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed12-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed12-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed12-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed12-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed12-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed13-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed13-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed13-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed13-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed13-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed13-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed13-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed14-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed14-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed14-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed14-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed14-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed14-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_0-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_0-seed14-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed10-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed10-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed10-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed10-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed10-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed10-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed10-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed11-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed11-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed11-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed11-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed11-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed11-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed11-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed12-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed12-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed12-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed12-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed12-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed12-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed12-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed13-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed13-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed13-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed13-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed13-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed13-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed13-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed14-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed14-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed14-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed14-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed14-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed14-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-zipf_1-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-zipf_1-seed14-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-sine-seed10-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed10-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-sine-seed10-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed10-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed10-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed10-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed10-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-sine-seed11-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed11-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-sine-seed11-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed11-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed11-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed11-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed11-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-sine-seed12-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed12-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-sine-seed12-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed12-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed12-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed12-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed12-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-sine-seed13-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed13-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-sine-seed13-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed13-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed13-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed13-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed13-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact1000-sine-seed14-LinUCB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed14-LinUCB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact1000-sine-seed14-CLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed14-CLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed14-SCLUB",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed14-SCLUB.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact1000-sine-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact1000-sine-seed14-LC-CLUB-L_C0.5.json",
+      "group": "exact1000",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed10-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed10-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed10-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed10-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed10-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed10-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed10-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed11-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed11-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed11-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed11-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed11-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed11-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed11-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed12-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed12-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed12-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed12-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed12-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed12-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed12-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed13-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed13-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed13-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed13-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed13-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed13-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed13-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed14-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed14-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed14-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed14-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed14-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed14-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_0-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_0-seed14-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed10-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed10-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed10-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed10-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed10-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed10-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed10-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed11-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed11-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed11-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed11-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed11-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed11-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed11-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed12-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed12-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed12-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed12-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed12-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed12-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed12-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed13-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed13-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed13-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed13-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed13-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed13-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed13-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed14-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed14-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed14-CLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed14-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed14-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed14-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-zipf_1-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-zipf_1-seed14-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-sine-seed10-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed10-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-sine-seed10-CLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed10-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed10-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed10-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-sine-seed10-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-sine-seed11-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed11-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-sine-seed11-CLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed11-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed11-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed11-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-sine-seed11-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-sine-seed12-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed12-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-sine-seed12-CLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed12-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed12-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed12-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-sine-seed12-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-sine-seed13-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed13-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-sine-seed13-CLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed13-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed13-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed13-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-sine-seed13-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "exact200-sine-seed14-LinUCB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed14-LinUCB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "exact200-sine-seed14-CLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed14-CLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed14-SCLUB",
+      "config": "campaigns/configs/pllm/exact200-sine-seed14-SCLUB.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "exact200-sine-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/pllm/exact200-sine-seed14-LC-CLUB-L_C0.5.json",
+      "group": "exact200",
+      "space": "pllm",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    }
+  ]
+}

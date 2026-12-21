@@ -1,0 +1,6 @@
+{
+  "project": "LC-CLUB",
+  "version": "1.0.0",
+  "rng_protocol": "seedsequence",
+  "theta_protocol": "b4_orthogonal"
+}

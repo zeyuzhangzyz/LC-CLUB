@@ -1,0 +1,150 @@
+{
+ "case": {
+  "id": "phmain-unit_sphere-zipf_1-14-Phase_a2_C0.5",
+  "group": "phmain",
+  "space": "unit_sphere",
+  "arrival": "zipf_1",
+  "seed": 14,
+  "users": 1000,
+  "rounds": 100000000,
+  "label": "Phase_a2_C0.5",
+  "policies": [
+   {
+    "id": "Phase_a2_C0.5",
+    "family": "Phase-LC-CLUB-L",
+    "coefficient": 0.5,
+    "phase_alpha": 2
+   }
+  ],
+  "extra_snapshots": [
+   99000000
+  ]
+ },
+ "results": [
+  {
+   "method": "Phase-LC-CLUB-L",
+   "q": 6543,
+   "regret": 445541.62866762397,
+   "uniform_actions": 0,
+   "pre_cert_regret": 300955.14982266014,
+   "first_admission": 15966001,
+   "last_admission": 99971297,
+   "admitted": 508,
+   "admission_error_median": 0.06269357241792532,
+   "certified_error_median": 0.04086733567073096,
+   "policy_id": "Phase-LC-CLUB-L_C0.5",
+   "shared_pool_mode": "identical_closed_neighborhoods_power_of_two",
+   "shared_pool_count": 139,
+   "certification_rule": "phase_own_count",
+   "certification_increment": 1.0,
+   "admission_own_count": 6543,
+   "all_admitted": false,
+   "edge_semantics": "direct_certified_edges",
+   "final_stage": 2,
+   "final_stage_gamma": 1.0,
+   "final_stage_count": 30116,
+   "final_stage_start": 15966001,
+   "stage_admissions": [
+    46,
+    216,
+    508
+   ],
+   "uniform_count_max": 0,
+   "edge_TP": 16722,
+   "edge_FP": 0,
+   "edge_count": 16722,
+   "edge_precision": 1.0,
+   "edge_recall": 0.3378181818181818,
+   "cross_pairs_max_by_stage": [
+    673,
+    1401,
+    0
+   ],
+   "cross_pairs_first_round": 201000,
+   "cross_pairs_last_round": 15966000,
+   "blocks_ending_with_cross_pairs": 15766,
+   "blocks": 100000,
+   "stage_starts": [
+    1,
+    1774001,
+    15966001
+   ],
+   "stage_gammas": [
+    2.0,
+    1.4142135623730951,
+    1.0
+   ],
+   "stage_counts": [
+    6543,
+    14051,
+    30116
+   ],
+   "id": "Phase_a2_C0.5",
+   "policy_spec": {
+    "method": "Phase-LC-CLUB-L",
+    "policy_id": "Phase-LC-CLUB-L_C0.5",
+    "kind": "ac",
+    "phase": true,
+    "q": 6543,
+    "prefix_policy": 1,
+    "shared_pool_mode": "identical_closed_neighborhoods_power_of_two",
+    "admission_mode": 0,
+    "pooling_mode": 1,
+    "phase_alpha": 2.0,
+    "phase_gamma0": 2.0,
+    "phase_base_rounds": 1774000,
+    "stage_starts": [
+     1,
+     1774001,
+     15966001
+    ],
+    "stage_gammas": [
+     2.0,
+     1.4142135623730951,
+     1.0
+    ],
+    "stage_counts": [
+     6543,
+     14051,
+     30116
+    ],
+    "radius_parameters_phase": {
+     "coefficient": 0.5,
+     "noise_bound": 1.0,
+     "d": 10,
+     "lambda_proxy": 0.05,
+     "ridge": 1.0,
+     "norm_bound": 1.0
+    },
+    "certification_rule": "phase_own_count",
+    "certification_increment": 1.0,
+    "admission_own_count": 6543
+   },
+   "family": "Phase-LC-CLUB-L"
+  }
+ ],
+ "checkpoints": {
+  "20000000": {
+   "Phase_a2_C0.5": 388274.91418885463
+  },
+  "40000000": {
+   "Phase_a2_C0.5": 417066.85580962047
+  },
+  "60000000": {
+   "Phase_a2_C0.5": 431164.537000826
+  },
+  "80000000": {
+   "Phase_a2_C0.5": 439865.3255451527
+  },
+  "99000000": {
+   "Phase_a2_C0.5": 445297.9501697684
+  },
+  "100000000": {
+   "Phase_a2_C0.5": 445541.62866762397
+  }
+ },
+ "stream": "f67985b5d440f2cc1ca396144d4b1758f7eba0bb360cd04f84457dc0611c6bde",
+ "driver": "bb94815e80a95af0a3808f0a33d583a88a013922517def783754831860ed30fe",
+ "theta": "659be6b3eaf2edb10b629402e9bced780b5057b1d5928ed905be5200b6b241c0",
+ "labels": "bbdaed34ddb84891085b7279daa6e45d3336e5e8925f5fc218042c671c4f0e10"
+}

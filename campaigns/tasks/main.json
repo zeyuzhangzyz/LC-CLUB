@@ -1,0 +1,4204 @@
+{
+  "tasks": [
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed10-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed11-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed12-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed13-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0-seed14-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed10-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed11-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed12-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed13-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_0p5-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_0p5-seed14-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed10-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed11-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed12-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed13-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1-seed14-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed10-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed11-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed12-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed13-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-zipf_1p5-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-zipf_1p5-seed14-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed10-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed11-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed12-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed13-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-LinUCB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-LinUCB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-Oracle",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-Oracle.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-CLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-CLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-SCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-SCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-UniCLUB",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-UniCLUB.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-LC-CLUB-U_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "unit_sphere-sine-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/unit_sphere-sine-seed14-LC-CLUB-L_C0.5.json",
+      "space": "unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed10-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed11-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed12-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed13-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0-seed14-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed10-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed11-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed12-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed13-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_0p5-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_0p5-seed14-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed10-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed11-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed12-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed13-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1-seed14-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed10-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed11-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed12-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed13-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-zipf_1p5-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-zipf_1p5-seed14-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed10-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed11-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed12-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed13-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-LinUCB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-LinUCB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-Oracle",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-Oracle.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-CLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-CLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-SCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-SCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-UniCLUB",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-UniCLUB.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-LC-CLUB-U_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "constructed_h2a4b4-sine-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/constructed_h2a4b4-sine-seed14-LC-CLUB-L_C0.5.json",
+      "space": "constructed_h2a4b4",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed10-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed11-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed12-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed13-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0-seed14-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed10-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed11-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed12-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed13-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_0p5-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_0p5-seed14-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_0p5",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed10-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed11-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed12-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed13-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1-seed14-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed10-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed11-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed12-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed13-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-zipf_1p5-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-zipf_1p5-seed14-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "zipf_1p5",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed10-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed10-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 10,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed11-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed11-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 11,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed12-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed12-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 12,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed13-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed13-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 13,
+      "method": "LC-CLUB-L_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-LinUCB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-LinUCB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LinUCB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-Oracle",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-Oracle.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "Oracle"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-CLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-CLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "CLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-SCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-SCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "SCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-UniCLUB",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-UniCLUB.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "UniCLUB"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-LC-CLUB-U_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-LC-CLUB-U_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-U_C0.5"
+    },
+    {
+      "task_id": "augmented_unit_sphere-sine-seed14-LC-CLUB-L_C0.5",
+      "config": "campaigns/configs/main/augmented_unit_sphere-sine-seed14-LC-CLUB-L_C0.5.json",
+      "space": "augmented_unit_sphere",
+      "arrival": "sine",
+      "seed": 14,
+      "method": "LC-CLUB-L_C0.5"
+    }
+  ]
+}

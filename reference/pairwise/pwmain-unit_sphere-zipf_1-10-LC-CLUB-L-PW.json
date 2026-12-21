@@ -1,0 +1,123 @@
+{
+ "case": {
+  "id": "pwmain-unit_sphere-zipf_1-10-LC-CLUB-L-PW",
+  "group": "pwmain",
+  "space": "unit_sphere",
+  "arrival": "zipf_1",
+  "rule": null,
+  "seed": 10,
+  "rounds": 100000000,
+  "users": 1000,
+  "label": "LC-CLUB-L-PW",
+  "policies": [
+   {
+    "id": "LC-CLUB-L-PW_C0.5",
+    "family": "LC-CLUB-L-PW",
+    "coefficient": 0.5
+   }
+  ],
+  "extra_snapshots": [
+   99000000
+  ]
+ },
+ "results": [
+  {
+   "method": "LC-CLUB-L",
+   "q": 15685,
+   "regret": 255454.12911990666,
+   "uniform_actions": 0,
+   "pre_cert_regret": 254102.98265284102,
+   "first_admission": 876208,
+   "last_admission": 99153008,
+   "admitted": 315,
+   "admission_error_median": 0.047225692991277234,
+   "certified_error_median": 0.031018064068913893,
+   "policy_id": "LC-CLUB-L_C0.5",
+   "q_source": "derived_uniform_radius_crossing",
+   "radius_parameters": {
+    "coefficient": 0.5,
+    "noise_bound": 1.0,
+    "d": 10,
+    "lambda_proxy": 0.05,
+    "ridge": 1.0,
+    "norm_bound": 1.0
+   },
+   "radius_cutoff": 0.18561553006146872,
+   "radius_at_admission": 0.18561445436720558,
+   "radius_before_admission": 0.18561591986297335,
+   "shared_pool_mode": "identical_closed_neighborhoods_power_of_two",
+   "shared_pool_count": 106,
+   "certification_rule": "empirical_radius_inverse_log_k",
+   "certification_increment": 0.2710850306818168,
+   "admission_own_count": 57859,
+   "all_admitted": false,
+   "edge_semantics": "direct_certified_edges",
+   "edge_TP": 8306,
+   "edge_FP": 0,
+   "edge_count": 8306,
+   "edge_precision": 1.0,
+   "edge_recall": 0.1677979797979798,
+   "provisional_audit_atol": null,
+   "provisional": "pairwise_full_history",
+   "provisional_actions": 27580311,
+   "provisional_edge_TP": 36103,
+   "provisional_edge_FP": 0,
+   "provisional_agents": 1000,
+   "provisional_first": 384565,
+   "id": "LC-CLUB-L-PW_C0.5",
+   "policy_spec": {
+    "method": "LC-CLUB-L",
+    "policy_id": "LC-CLUB-L_C0.5",
+    "kind": "ac",
+    "q": 15685,
+    "shared_pool_mode": "identical_closed_neighborhoods_power_of_two",
+    "q_source": "derived_uniform_radius_crossing",
+    "prefix_policy": 1,
+    "admission_mode": 0,
+    "pooling_mode": 1,
+    "gamma": 0.7424621202458749,
+    "gap_multiplier": 1.0,
+    "certification_rule": "empirical_radius_inverse_log_k",
+    "certification_increment": 0.2710850306818168,
+    "admission_own_count": 57859,
+    "radius_parameters": {
+     "coefficient": 0.5,
+     "noise_bound": 1.0,
+     "d": 10,
+     "lambda_proxy": 0.05,
+     "ridge": 1.0,
+     "norm_bound": 1.0
+    },
+    "radius_cutoff": 0.18561553006146872,
+    "radius_at_admission": 0.18561445436720558,
+    "radius_before_admission": 0.18561591986297335,
+    "provisional": "pairwise_full_history"
+   },
+   "family": "LC-CLUB-L-PW"
+  }
+ ],
+ "checkpoints": {
+  "20000000": {
+   "LC-CLUB-L-PW_C0.5": 236325.42613393487
+  },
+  "40000000": {
+   "LC-CLUB-L-PW_C0.5": 250661.2588648941
+  },
+  "60000000": {
+   "LC-CLUB-L-PW_C0.5": 254355.94510883323
+  },
+  "80000000": {
+   "LC-CLUB-L-PW_C0.5": 255256.98010217174
+  },
+  "99000000": {
+   "LC-CLUB-L-PW_C0.5": 255449.39129950036
+  },
+  "100000000": {
+   "LC-CLUB-L-PW_C0.5": 255454.12911990666
+  }
+ },
+ "stream": "e3d63a816775ef8d4ccb699e74d7bbe47a6c67891a3eb0752dcadeab94e342b8",
+ "driver": "36402e7525fc678e708f23f085974b2e9d254951703deb959e0d884ecedb7395",
+ "theta": "90b5ea7e18d59943f0abdc921148f4d66c9477f9f390ac19fb3f971db3ddb9fa",
+ "labels": "bbdaed34ddb84891085b7279daa6e45d3336e5e8925f5fc218042c671c4f0e10"
+}

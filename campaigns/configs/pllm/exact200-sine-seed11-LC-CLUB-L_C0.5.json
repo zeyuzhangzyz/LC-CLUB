@@ -1,0 +1,47 @@
+{
+  "rounds": 100000000,
+  "block": 1000,
+  "users": 200,
+  "clusters": 10,
+  "d": 10,
+  "arms": 8,
+  "gap": 0.4577515909688048,
+  "center_norm": 1.0,
+  "context_variance": 0.0,
+  "certification": {
+    "rule": "empirical_count_radius",
+    "coefficients": [
+      0.5
+    ],
+    "moment_factor": 0.5,
+    "ridge": 1.0,
+    "norm_bound": 1.4823529165883464
+  },
+  "seeds": [
+    11
+  ],
+  "alphas": [
+    1.5
+  ],
+  "workers": 1,
+  "arm_space": "pllm",
+  "reward_model": "centered_bernoulli",
+  "reward_sd": 1.0,
+  "recording": {
+    "schema_version": 3,
+    "snapshot_schedule": "multiscale_10k_to_100m",
+    "regret_schedule": "multiscale_100k_to_100m"
+  },
+  "arrival": {
+    "model": "sine",
+    "amplitude": 1.0,
+    "period_rounds": 10000000
+  },
+  "selected_policy_ids": [
+    "LC-CLUB-L_C0.5"
+  ],
+  "rng_protocol": "seedsequence",
+  "theta_protocol": "fixed",
+  "pllm_catalog": "data/pllm_catalog.npz",
+  "persona_mode": "exact"
+}
